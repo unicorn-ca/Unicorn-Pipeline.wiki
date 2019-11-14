@@ -1,16 +1,16 @@
-# Unicorn Pipeline 
+# Unicorn Pipeline
 
-![##Quick Start](https://example.com)
+## [Quick Start](https://example.com)
 Description
 
-## ![Deployment](https://example.com)
+## [Deployment](https://example.com)
 Description
 
-## ![Usage](https://example.com)
+## [Usage](https://example.com)
 Description
 
-## ![Connecting to external resources](https://example.com)
+## [Connecting to external resources](https://example.com)
 Description
 
-## ![Getting Security Reports](https://example.com)
+## [Getting Security Reports](https://example.com)
 Description
