@@ -1,5 +1,3 @@
-# Unicorn Pipeline
-
 ## [Quick Start](https://example.com)
 Description
 
